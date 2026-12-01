@@ -28,20 +28,20 @@
     "@fontsource-variable/bricolage-grotesque": "^5.3.0",
     "@fontsource-variable/source-serif-4": "^5.3.1",
     "@fontsource/ibm-plex-mono": "^5.3.0",
-    "astro": "^7.4.7"
+    "astro": "^7.4.13"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^5.10.0",
-    "eslint": "^10.14.0",
-    "eslint-plugin-astro": "^3.2.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.2",
     "globals": "^17.14.0",
-    "postcss-html": "^2.0.0",
-    "stylelint": "^18.0.0",
+    "postcss-html": "^2.0.1",
+    "stylelint": "^18.1.0",
     "stylelint-config-html": "^2.0.0",
-    "stylelint-config-standard": "^41.0.0",
+    "stylelint-config-standard": "^41.1.0",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.72.1"
+    "typescript-eslint": "^8.74.0"
   }
 }
