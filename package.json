@@ -25,7 +25,7 @@
     "lint:fix": "eslint . --fix && stylelint \"src/**/*.{css,astro}\" --fix"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "@fontsource-variable/bricolage-grotesque": "^6.0.2",
     "@fontsource-variable/source-serif-4": "^5.3.1",
     "@fontsource/ibm-plex-mono": "^5.3.1",
     "astro": "^7.4.14"
